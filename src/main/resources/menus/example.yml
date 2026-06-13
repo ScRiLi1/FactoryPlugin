@@ -1,0 +1,172 @@
+id: example
+title: "§8Фабрика"
+size: 27
+type: generic
+
+slots:
+  axe:
+    inventorySlot: 2
+    exclusiveProduction: true
+    product:
+      internalId: iron_axe
+      name: "Железная кирка"
+      productionTime: "25s"
+      description:
+        - "§7Острый топор из железа"
+        - "§7Подходит для рубки леса и голов"
+      ingredients:
+        - material: IRON_INGOT
+          amount: 3
+        - material: STICK
+          amount: 2
+      result:
+        material: IRON_AXE
+        amount: 1
+        nbt:
+          mining_level: 5
+          efficiency: 55.0
+      timerIcon:
+        name: "§eКуётся... §7%percent%"
+        lore: "§7%progress% §e%time%"
+        
+  axe_1:
+    inventorySlot: 26
+    exclusiveProduction: true
+    product:
+      internalId: iron_axe
+      name: "Улучшенный железный топор"
+      productionTime: "45s"
+      description:
+        - "§7Сбалансированный железный топор"
+        - "§7Верный спутник опытного лесоруба"
+      ingredients:
+        - material: IRON_INGOT
+          amount: 3
+        - material: STICK
+          amount: 2
+      result:
+        material: IRON_AXE
+        amount: 1
+        enchantments:
+          efficiency: 5
+          unbreaking: 3
+      timerIcon:
+        name: "§eКуётся... §7%percent%"
+        lore: "§7%progress% §e%time%"
+  pickaxe:
+    inventorySlot: 1
+    exclusiveProduction: true
+    product:
+      internalId: iron_pickaxe
+      name: "Железная кирка"
+      productionTime: "40s"
+      description:
+        - "§7Прочная кирка из железа"
+        - "§7Подходит для добычи первых ресурсов"
+      ingredients:
+        - material: IRON_INGOT
+          amount: 3
+        - material: STICK
+          amount: 2
+      result:
+        material: IRON_PICKAXE
+        amount: 1
+        nbt:
+          mining_level: 5
+          efficiency: 55.0
+      timerIcon:
+        name: "§eКуётся... §7%percent%"
+        lore: "§7%progress% §e%time%"
+        
+  pickaxe_1:
+    inventorySlot: 17
+    exclusiveProduction: true
+    product:
+      internalId: iron_pickaxe
+      name: "Улучшенная железная кирка"
+      productionTime: "60s"
+      description:
+        - "§7Закаленная железная кирка"
+        - "§7Верный спутник опытного шахтера"
+      ingredients:
+        - material: IRON_INGOT
+          amount: 3
+        - material: STICK
+          amount: 2
+      result:
+        material: IRON_PICKAXE
+        amount: 1
+        enchantments:
+          efficiency: 5
+          unbreaking: 3
+      timerIcon:
+        name: "§eКуётся... §7%percent%"
+        lore: "§7%progress% §e%time%"
+        
+  sword_1:
+    inventorySlot: 8
+    exclusiveProduction: true
+    product:
+      internalId: iron_sword1
+      name: "Улучшенный железный меч"
+      productionTime: "50s"
+      description:
+        - "§7Закаленный железный меч"
+        - "§7Верный спутник опытного воина"
+      ingredients:
+        - material: IRON_INGOT
+          amount: 2
+        - material: STICK
+          amount: 1
+      result:
+        material: IRON_SWORD
+        amount: 1
+        enchantments:
+          sharpness: 5
+          unbreaking: 3
+          fire_aspect: 2
+      timerIcon:
+        name: "§eКуётся... §7%percent%"
+        lore: "§7%progress% §e%time%"
+        
+  sword:
+    inventorySlot: 0
+    exclusiveProduction: true
+    product:
+      internalId: iron_sword
+      name: "Железный меч"
+      productionTime: "30s"
+      description:
+        - "§7Крепкий меч из железа"
+        - "§7Подходит для начинающих воинов"
+      ingredients:
+        - material: IRON_INGOT
+          amount: 2
+        - material: STICK
+          amount: 1
+      result:
+        material: IRON_SWORD
+        amount: 1
+      timerIcon:
+        name: "§eКуётся... §7%percent%"
+        lore: "§7%progress% §e%time%"
+
+  bread:
+    inventorySlot: 9
+    exclusiveProduction: false
+    product:
+      internalId: bread
+      name: "Хлеб"
+      productionTime: "5s"
+      price: 10.0
+      description:
+        - "§7Простая еда"
+      ingredients:
+        - material: WHEAT
+          amount: 3
+      result:
+        material: BREAD
+        amount: 3
+      timerIcon:
+        name: "§eПечётся... §7%percent%"
+        lore: "§7%progress% §e%time%"

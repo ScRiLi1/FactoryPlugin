@@ -1,0 +1,27 @@
+name: FactoryPlugin
+version: ${version}
+main: com.factory.FactoryPlugin
+api-version: '1.20'
+description: Factory production GUI plugin
+
+commands:
+  factory:
+    description: Factory plugin main command
+    usage: |
+      /factory                          - open factory in current zone
+      /factory stats                    - view your production statistics
+      /factory reload                   - reload configs (admin)
+      /factory zone wand                - get selection wand
+      /factory zone create <id> <tmpl> - create zone
+      /factory zone delete <id>         - delete zone
+      /factory zone list                - list zones
+
+softdepend: [Vault, EcoMetrics]
+
+permissions:
+  factory.use:
+    description: Open factory menus
+    default: true
+  factory.admin:
+    description: Manage factory zones
+    default: op

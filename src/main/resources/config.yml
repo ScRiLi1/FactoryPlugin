@@ -1,0 +1,43 @@
+# FactoryPlugin configuration
+
+# Test mode - instant production
+test-mode:
+  # If true, production completes instantly
+  enabled: false
+
+# Production settings
+production:
+  # How often (in ticks) to check production progress
+  tick-interval: 20
+
+# Economy settings  
+economy:
+  # Use Vault economy
+  enabled: true
+
+# Notification settings
+notifications:
+  # Enable notifications to nation members
+  enabled: true
+  # Sound settings
+  sounds:
+    # Sound when production starts
+    production-start:
+      sound: BLOCK_ANVIL_USE
+      volume: 0.5
+      pitch: 1.2
+    # Sound when production completes
+    production-complete:
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 1.0
+      pitch: 1.0
+    # Sound when collecting finished product
+    production-collect:
+      sound: ENTITY_PLAYER_LEVELUP
+      volume: 0.7
+      pitch: 1.5
+    # Sound when canceling production
+    production-cancel:
+      sound: BLOCK_ANVIL_BREAK
+      volume: 0.5
+      pitch: 0.8
